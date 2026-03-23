@@ -14,6 +14,10 @@ public class Calculadora {
     return a * b;
    }
 
+  public double dividir(int a, int b) {
+    return (double) a / b;
+   }
+
 
    }
 
